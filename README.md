@@ -44,21 +44,11 @@ The Sign3 SDK is an Android-based fraud prevention toolkit designed to assess de
 
 2. **Add Sign3SDK Dependency in App-Level Gradle**
 
-     **Option 1: Device Intelligence only**
-   
    ```groovy
    dependencies {
-       implementation 'com.sign3.intelligence:intelligence-playstore-lite:4.x.x'
+       implementation 'com.sign3.intelligence:intelligence-playstore-lite:x.x.x'
    }
    ```
-
-   **Option 2: Device Intelligence + Behavioural Biometrics**
-
-   ```groovy
-   dependencies {
-       implementation 'com.sign3.intelligence:intelligence-playstore-lite:5.x.x'
-   }
-     ```
    - Checkout the [latest_version](https://github.com/Sign3labs/sdk-integration-guide/tree/main?tab=readme-ov-file#changelog)
 
 4. **After adding the dependency, sync your project with Gradle files to ensure the library is properly integrated.**
@@ -508,6 +498,14 @@ Sign3Intelligence.getInstance(this).getIntelligence(new IntelligenceListener() {
  - Use passive analysis of keystrokes, touches, swipes, sensors, and pointer movements to proactively prevent modern fraud.
  - ANR issues have been identified and fixed.
  - Other minor bugs resolved and overall performance improvements.
+### 4.2.2
+- Minor improvements and bugfixes.
+- Security Enhancements on existing signal detections.
+### 4.2.1
+- Enhanced rooting based RASP checks including advanced root detection.
+- Enhanced hooking based runtime detections.
+- Enhanced integration flows in android, and streamlined internal flows.
+- Added deeper security hardening, spoofing detection logics, deep traces, enhanced fingerprinting in more attack vulnerable devices.
 ### 4.1.1
 - Minor stability fixes and improvements.
 ### 4.1.0
