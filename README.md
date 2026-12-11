@@ -476,6 +476,11 @@ Sign3Intelligence.getInstance(this).getIntelligence(new IntelligenceListener() {
 <br>
 
 ## Changelog
+### 5.2.4
+ - Added critical security patch fixes.
+### 5.2.3
+ - Added support for SDK based action dialogs - ALLOW, WARNING, BLOCK.
+ - Bump Ads id version to 18.3.0
 ### 5.2.2
  - Minor improvements and bug fixes.
 ### 5.2.1
@@ -501,6 +506,11 @@ Sign3Intelligence.getInstance(this).getIntelligence(new IntelligenceListener() {
 ### 4.2.2
 - Minor improvements and bugfixes.
 - Security Enhancements on existing signal detections.
+- Added ruleAction to response contract for enabling/disabling custom rule based actions.
+- Enhanced rooting based RASP checks including advanced root detection.
+- Enhanced hooking based runtime detections.
+- Enhanced integration flows in android, and streamlined internal flows.
+- Added deeper security hardening, spoofing detection logics, deep traces, enhanced fingerprinting in more attack vulnerable devices.
 ### 4.2.1
 - Enhanced rooting based RASP checks including advanced root detection.
 - Enhanced hooking based runtime detections.
