@@ -476,6 +476,8 @@ Sign3Intelligence.getInstance(this).getIntelligence(new IntelligenceListener() {
 <br>
 
 ## Changelog
+### 5.2.5
+ - Minor improvements and bug fixes. 
 ### 5.2.4
  - Added critical security patch fixes.
 ### 5.2.3
